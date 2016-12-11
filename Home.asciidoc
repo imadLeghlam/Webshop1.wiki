@@ -1,0 +1,12 @@
+                                   Welcome to the Webshop wiki!
+
+1- How to install : 
+first step to use txtUml in to add this link into Eclips mars after installing it and installing Eclipse for Java Developers also .
+The link : (txtuml.inf.elte.hu/wiki/doku.php) 
+follow the rest here : txtuml.inf.elte.hu/wiki/doku.php?id=v050:install
+
+
+2-what is the project about : 
+ #Webshop TXTUML .
+This project is to creat webshop page and what does it contain two classes that shows : The Class Diagram And the state machine diagram And the model Webshop.x.model which contains the model elements In "webshop.xtxtuml" like:( Administrator,user,Customer ... ) and we handle this element in both class diagram and state machine that give us some actions 
+.
